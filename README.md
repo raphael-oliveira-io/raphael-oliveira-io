@@ -20,6 +20,12 @@ I'm a Senior .NET Software Engineer based in Portugal, with 15 years in software
 - Telegram bot for shopping lists, with the business rules kept apart from the Telegram API
 - Integration tests that run whole conversations against a real PostgreSQL with Testcontainers
 
+**[sdd-vault](https://github.com/RaphaeLogico/sdd-vault)** · JavaScript, Node.js, Obsidian
+- Claude Code plugin that links the specs, tickets and decisions of one or more repos in a single Obsidian vault
+- A hook checks each note as it is written and reports when a ticket and its spec disagree
+
+<a href="https://github.com/RaphaeLogico/sdd-vault"><img src="https://raw.githubusercontent.com/RaphaeLogico/sdd-vault/main/assets/demo.webp" alt="sdd-vault demo: a terminal session on the left and the linked notes growing in the Obsidian graph on the right" width="640"></a>
+
 **[2D Shape Editor for Unity](https://github.com/Henry00IS/ShapeEditor)** · C#, open source contributions, in review
 - [Fix for editor crashes](https://github.com/Henry00IS/ShapeEditor/pull/51) caused by self-touching polygons in the convex decomposition step
 - [Half-edge mesh builder](https://github.com/Henry00IS/ShapeEditor/pull/54) that creates RealtimeCSG brushes directly from polygon meshes, with tests
