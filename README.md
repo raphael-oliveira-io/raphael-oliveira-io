@@ -16,6 +16,10 @@ I'm a Senior .NET Software Engineer based in Portugal, with 15 years in software
 - Background services on the .NET Generic Host, with at-least-once reminder delivery and atomic file updates
 - More than 1,100 automated tests, run on every push
 
+**[MarvimCompras](https://github.com/RaphaeLogico/MarvimCompras)** · C#, .NET 10, EF Core, PostgreSQL
+- Telegram bot for shopping lists, with the business rules kept apart from the Telegram API
+- Integration tests that run whole conversations against a real PostgreSQL with Testcontainers
+
 **[2D Shape Editor for Unity](https://github.com/Henry00IS/ShapeEditor)** · C#, open source contributions, in review
 - [Fix for editor crashes](https://github.com/Henry00IS/ShapeEditor/pull/51) caused by self-touching polygons in the convex decomposition step
 - [Half-edge mesh builder](https://github.com/Henry00IS/ShapeEditor/pull/54) that creates RealtimeCSG brushes directly from polygon meshes, with tests
